@@ -18,6 +18,12 @@ The app provides a browser dashboard where a shop operator can:
 
 The project is configured for the example shop **Corner Shop Kirana & Wholesale** in Pune.
 
+## Frontend preview
+
+The live dashboard combines the product catalog, current bill desk, inventory summary, order history, customer Khata, and GST audit views in one responsive interface.
+
+![ShopLedger frontend dashboard](./docs/frontend.png)
+
 ## Module map
 
 ```text
